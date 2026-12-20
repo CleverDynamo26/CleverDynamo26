@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm CleverDynamo26 🪐
 
-<!--
-**CleverDynamo26/CleverDynamo26** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend developer · Python, Go & Rust
 
-Here are some ideas to get you started:
+**What are you interested in?**
+Mostly CLI design and CSS.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What are you working on right now?**
+Learning Julia and R; Building a parser for an obscure format.
+
+**What do you do?**
+I'm a backend developer. Thinking in code. Based in Miami.
+
+**What do you work with?**
+`SQL` · `Python & SQL` · `Python & Flask` · `Go & PostgreSQL` · `Scala` · `Swift & iOS`.
+
+_Happy coding!_
+
+---
+
+_Any fool can write code that a computer can understand. — Martin Fowler_
